@@ -1,0 +1,31 @@
+20251226-12:30:55.369488000 : Created session
+20251226-12:30:55.369912000 : Connecting to stunnel on port 5001 (Source :0)
+20251226-12:30:55.372600000 : Initiated logon request
+20251226-12:30:55.684024000 : Socket Error: Connection reset by peer
+20251226-12:30:55.684275000 : Disconnecting
+20251226-12:31:00.736005000 : Connecting to stunnel on port 5001 (Source :0)
+20251226-12:31:00.739477000 : Initiated logon request
+20251226-12:31:01.051275000 : Socket Error: Connection reset by peer
+20251226-12:31:01.051434000 : Disconnecting
+20251226-12:31:05.004922000 : Connecting to stunnel on port 5001 (Source :0)
+20251226-12:31:05.009082000 : Initiated logon request
+20251226-12:31:05.371484000 : Socket Error: Connection reset by peer
+20251226-12:31:05.371658000 : Disconnecting
+20251226-12:31:10.273313000 : Connecting to stunnel on port 5001 (Source :0)
+20251226-12:31:10.276741000 : Initiated logon request
+20251226-12:31:10.694908000 : Socket Error: Connection reset by peer
+20251226-12:31:10.695373000 : Disconnecting
+20251229-07:17:46.401717000 : Created session
+20251229-07:17:46.402211000 : Connecting to stunnel on port 5001 (Source :0)
+20251229-07:17:46.405240000 : Initiated logon request
+20251229-07:17:46.746757000 : Socket Error: Connection reset by peer
+20251229-07:17:46.747026000 : Disconnecting
+20251229-07:17:51.730304000 : Connecting to stunnel on port 5001 (Source :0)
+20251229-07:17:51.734058000 : Initiated logon request
+20251229-07:17:52.089113000 : Socket Error: Connection reset by peer
+20251229-07:17:52.089334000 : Disconnecting
+20251229-07:43:11.799231000 : Created session
+20251229-07:43:11.799717000 : Connecting to stunnel on port 5001 (Source :0)
+20251229-07:43:11.803686000 : Initiated logon request
+20251229-07:43:12.064237000 : Socket Error: Connection reset by peer
+20251229-07:43:12.064483000 : Disconnecting

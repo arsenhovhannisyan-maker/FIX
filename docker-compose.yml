@@ -1,0 +1,33 @@
+version: '3.9'
+
+services:
+  stunnel:
+    build:
+      context: ./stunnel
+    container_name: stunnel
+    volumes:
+      - ./stunnel/stunnel.conf:/etc/stunnel/stunnel.conf:ro
+      - ./stunnel/certs:/etc/stunnel/certs:ro
+    ports:
+      - "5001:5001"  # Для внешнего тестирования
+    networks:
+      - fix-network
+    restart: unless-stopped
+
+  web:
+    build: .
+    container_name: fix-app
+    depends_on:
+      - stunnel
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./config.cfg:/app/config.cfg:ro
+      - ./logs:/app/logs
+      - ./store:/app/store
+    networks:
+      - fix-network
+
+networks:
+  fix-network:
+    driver: bridge
